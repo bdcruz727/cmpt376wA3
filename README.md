@@ -1,14 +1,17 @@
 # LogLens
 
-LogLens is a locally run **command-line script** that counts the number of records in a **CSV log file**. It is designed to be used by computing students and interns with an understanding of CSV log files as well as using the terminal.
+LogLens is a locally run **command-line script** that counts the number of records in a **CSV log file**. It is designed for computing students and technical interns with familiarity working with CSV log files and Command-Line Interfaces (Terminals).
 
 ## Contents
 
 - [Capabilities](#capabilities)
 - [System Requirements](#system-requirements)
-- [Input format](#input-format)
+- [Input File Format](#input-file-format)
 - [Using LogLens](#using-loglens)
-- [Getting help](#getting-help)
+    - [Quick Start Guide](#quick-start-guide)
+    - [Running Your Files](#running-your-files)
+        - [Options](#options)
+- [Getting Help](#getting-help)
 
 ## Capabilities
 
@@ -23,23 +26,25 @@ LogLens does not:
 
 ## System Requirements
 
-Python 3.10 or newer is required. To check if Python is installed or which version you have installed, type `python --version` in your terminal.
+LogLens requires **Python 3.10 or newer**. To check if Python is installed, or which version you have installed, type `python --version` in your terminal.
 
 >[!NOTE]
->On some devices, `python` may be replaced by `py` or `python3`. For all examples in this document, `python` will be used, however please check which is compatible with your device.
+>This document uses `python` to execute python commands; however, your machine may use `python3` or `py` instead.
 
-## Input File format
-LogLens **ONLY** works with **CSV** files.
+## Input File Format
+LogLens operates with **CSV** files.
 
-Your CSV must have a header row with these exact column names: `timestamp`, `level`, and `message`. The `level` values must be `INFO`, `WARN`, or `ERROR`. See the [data/sample_logs.csv](data/sample_logs.csv) for a working example.
+Your CSV must have column headers with these **exact** column names: `timestamp`, `level`, and `message`.
+
+ The `level` values must be `INFO`, `WARN`, or `ERROR`. See the [sample data file](data/sample_logs.csv) for a valid example.
 
 ## Using LogLens
-This document provides information about how to use LogLens, required file formats and different filter options. For more detailed installation and troubleshooting information, please navigate to our [install guide](docs/INSTALL.md).
+This section provides information about how to use LogLens, required file formats and different filter options. For more detailed installation and troubleshooting information, please navigate to our [Installation Guide](docs/INSTALL.md).
 
 Download the ZIP file from the code tab of this repository and extract it. Note the location of the extracted folder.
 
 ### Quick Start Guide:
-1. Navigate to the root directory of LogLens
+1. Navigate to the repository root directory of LogLens
 ```bash
 cd root/directory/location
 ```
@@ -49,37 +54,48 @@ Replace the text after "cd" with the location of your LogLens folder.
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
 ```
-3. Check your result, the program should output the following:
-```bash
+3. Expected output:
+```text
 Records matching ERROR: 2
 ```
-### Running LogLens on your own files:
+### Running Your Files
 
-**Example:**
+As mentioned before, your log files must be **CSV** files with column headers `timestamp`, `level`, and `message`.
 
+Running LogLens on your files will take the form:
 ```bash
-python loglens.py --file <INSERT CSV FILE LOCATION HERE> <CHOSEN LOG LEVEL>
+python loglens.py --file <path> --level <level>
 ```
-Replace the placeholder with your file directory, with your chosen log level following it. Log level options are listed below.
-### Options:
+where `<path>` is the filepath of your log file **relative** to the repository root, and `level` is your chosen log level to filter. 
 
-| Option | Required | Description |
-|---|---|---|
-| `--file` | Yes | Path to the CSV log file |
-| `--level` | No | Count only `INFO`, `WARN`, or `ERROR` records. If omitted, all records are counted |
+Please note that the `--file` argument is mandatory, but `level` is optional. For more information, please see [Options](#options).
 
-**Example:** Counting ALL records in a CSV:
+**Example:** To run LogLens on a log file named `mylog.csv` located inside the repository's `data` folder, filtering by `ERROR` logs:
+```bash
+python loglens.py --file data/mylog.csv --level ERROR
+```
+
+#### Options:
+
+| Option | Required | Values | Description |
+|---|---|---|---|
+| `--file`| Yes | A valid path to a valid CSV file | Path to the CSV log file relative to the repository root |
+| `--level`| No | `INFO`, `WARN`, or `ERROR` | Count only `INFO`, `WARN`, or `ERROR` records. If omitted, all records are counted |
+
+**Example:** To count all records in the provided sample CSV file:
 ```bash
 python loglens.py --file data/sample_logs.csv
 ```
-Expected Output:
+Expected output:
 ```text
 Records matching ALL: 6
 ```
 
-To list all options, run `python loglens.py --help`.
-
-LogLens only reads your file. It does not modify, repair, or analyze it, and it does not send your data anywhere.
+To see valid command-line options, run: 
+```bash
+python loglens.py --help.
+```
+**Note:** LogLens only reads data from your file. It does not modify, repair, or analyze it, and it does not send your data to other machines.
 
 ## Getting help
 
