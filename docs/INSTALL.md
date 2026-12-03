@@ -88,7 +88,7 @@ Expected output::
 Records matching ERROR: 2
 ```
 
-Once your setup works, see [Using LogLens](../README.md#using-loglens) to run it on your own files.
+Once your setup works, see [Running Your Files](../README.md#running-your-files) to run it on your own files.
 
 If you see something different than expected, see [Troubleshooting](#troubleshooting).
 
