@@ -26,7 +26,10 @@ LogLens does not:
 
 ## System Requirements
 
-LogLens requires **Python 3.10 or newer**. To check if Python is installed, or which version you have installed, type `python --version` in your terminal.
+LogLens requires **Python 3.10 or newer**. To check if Python is installed, or which version you have installed, open a terminal and run:
+```bash 
+python --version 
+```
 
 >[!NOTE]
 >This document uses `python` to execute python commands; however, your machine may use `python3` or `py` instead.
