@@ -16,7 +16,7 @@ To learn about LogLens features, capabilities, and command-line options, please 
 
 ## Prerequisites
 To use LogLens, you will need:
-* **Python 3.10**, or newer. You may download the latest version of Python on the official [Python Download](https://www.python.org/downloads/) page.
+* **Python 3.10**, or newer. You may download the latest version of Python on the official [Python Download](https://www.python.org/downloads/) page. LogLens only uses the Python standard library; no additional packages are needed.
 
 * A **CSV** file containing logs from your computer that LogLens will read. The CSV **MUST** have column headers named exactly `timestamp`, `level`, and `message`. A sample data csv file has been provided, and is located at [`data/sample_logs.csv`](../data/sample_logs.csv).
 
@@ -29,7 +29,7 @@ To check your current Python version, open a terminal and run:
 python --version
 ```
 
-An internet connection is **not** required to run LogLens; LogLens runs locally on your machine, and does not communicate with other devices.
+An internet connection is **not** required to run LogLens; LogLens runs locally on your machine, and does not upload or transmit your data.
 
 ## Obtaining the Files
 
@@ -49,18 +49,14 @@ Open your terminal, and navigate to the repository root folder, which should con
 **Example:** If the root folder is named `LogLens` and is located in the `Downloads` folder:
 
 ```bash
-cd ~/Downloads/LogLens
+cd ~/Downloads/LogLens (replace with the location of your folder)
 ```
 
 To verify that you are in the right location, in your terminal, run:
 ```bash
 ls
 ```
-or, for Windows Command Prompt:
-
-```bat
-dir
-```
+or the equivalent command for your system.
 
 You should see a file named `loglens.py`.
 
@@ -130,7 +126,7 @@ LogLens could not find a file at the given path. Please ensure that:
 * The path you have given is relative to the root, and a file with that name actually exists at that location
     * Double check file/folder names and extensions for capitalization, typos, etc.
     * Use quotes around paths that contain spaces, e.g. `"data/my log file.csv"`
-* For files outside of the root folder, try using an *absolute* path, e.g. `/Users/<your_username>/documents/mylog.csv` for macOS, or `C:\Users\<your_username>\Documents\mylog.csv` for Windows.
+* For files outside of the root folder, try using an *absolute* path, e.g. `/path/to/your/mylog.csv`.
 </details>
 
 <details>
