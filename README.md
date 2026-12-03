@@ -97,6 +97,6 @@ python loglens.py --help.
 ```
 **Note:** LogLens only reads data from your file. It does not modify, repair, or analyze it, and it does not send your data to other machines.
 
-## Getting help
+## Getting Help
 
-If you run into an unexpected result, please consult the [install guide](docs/INSTALL.md) for troubleshooting advice. If the issue persists, please add an issue on this GitHub repository. Please include the command you ran, your Python version, and the output or error you saw. Don't post private or sensitive log data publicly. Describe the problem and include a small, sanitized example instead.
+If you run into an unexpected result, please consult the [install guide](docs/INSTALL.md#troubleshooting) for troubleshooting advice. If the issue persists, please add an issue on this GitHub repository. Please include the command you ran, your Python version, and the output or error you saw. Don't post private or sensitive log data publicly. Describe the problem and include a small, sanitized example instead.
