@@ -5,7 +5,7 @@ LogLens is a locally run command-line script that counts the number of records i
 ## Capabilities
 
 LogLens:
-- Reads your CSV log files and count log entries, either in total or filtered by log level
+- Reads your CSV log files and count records, either in total or filtered by log level
 - Runs locally on your device
 
 LogLens does not:
@@ -39,15 +39,19 @@ python loglens.py --file data/sample_logs.csv --level ERROR
 ```bash
 Records matching ERROR: 2
 ```
-
-### Options
+### Running LogLens on your own files:
+```bash
+python loglens.py --file <INSERT CSV FILE LOCATION HERE> <CHOSEN LOG LEVEL>
+```
+Replace the placeholder with your file directory, with your chosen log level following it. Log level options are listed below.
+### Options:
 
 | Option | Required | Description |
 |---|---|---|
 | `--file` | Yes | Path to the CSV log file |
 | `--level` | No | Count only `INFO`, `WARN`, or `ERROR` records. If omitted, all records are counted |
 
-To count all records in the sample file:
+Below is an example query to count ALL records:
 ```bash
 python loglens.py --file data/sample_logs.csv
 ```
