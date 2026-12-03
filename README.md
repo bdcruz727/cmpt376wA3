@@ -2,6 +2,14 @@
 
 LogLens is a locally run command-line script that counts the number of records in a CSV log file. It is designed to be used by computing students and interns with an understanding of CSV log files as well as using the terminal.
 
+## Contents
+
+- [Capabilities](#capabilities)
+- [System Requirements](#system-requirements)
+- [Using LogLens](#using-loglens)
+- [Input format](#input-format)
+- [Getting help](#getting-help)
+
 ## Capabilities
 
 LogLens:
