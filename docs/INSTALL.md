@@ -16,7 +16,7 @@ To learn about LogLens features, capabilities, and command-line options, please 
 
 ## Prerequisites
 To use LogLens, you will need:
-* **Python 3.10**, or newer. You may download the latest version of Python on the official [Python Download](https://www.python.org/downloads/) page. LogLens only uses the Python standard library; no additional packages are needed.
+* **Python 3.10**, or newer. You may download the latest version of Python on the official [Python Download](https://www.python.org/downloads/) page. LogLens only uses the Python standard library. No additional packages are needed.
 
 * A **CSV** file containing logs from your computer that LogLens will read. The CSV **MUST** have column headers named exactly `timestamp`, `level`, and `message`. A sample data csv file has been provided, and is located at [`data/sample_logs.csv`](../data/sample_logs.csv).
 
