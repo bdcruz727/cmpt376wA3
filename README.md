@@ -99,4 +99,4 @@ python loglens.py --help.
 
 ## Getting help
 
-If something doesn't work, create an issue in the repository. Please include the command you ran, your Python version, and the output or error you saw. Don't post private or sensitive log data publicly. Describe the problem and include a small, sanitized example instead.
+If you run into an unexpected result, please consult the [install guide](docs/INSTALL.md) for troubleshooting advice. If the issue persists, please add an issue on this GitHub repository. Please include the command you ran, your Python version, and the output or error you saw. Don't post private or sensitive log data publicly. Describe the problem and include a small, sanitized example instead.
