@@ -71,7 +71,7 @@ Run the following command:
 python loglens.py --file data/sample_logs.csv
 ```
 
-You should see:
+Expected output::
 ```text
 Records matching ALL: 6
 ```
@@ -82,7 +82,7 @@ LogLens also accepts certain options. `--level` filters records by log level (e.
 python loglens.py --file data/sample_logs.csv --level ERROR
 ```
 
-You should see:
+Expected output::
 
 ```text
 Records matching ERROR: 2
