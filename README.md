@@ -20,25 +20,25 @@ Python 3.10 or newer is required. To check if Python is installed or which versi
 >[!NOTE]
 >On some devices, `python` may be replaced by `py` or `python3`. For all examples in this document, `python` will be used, however please check which is compatible with your device.
 
+## Using LogLens
+This document provides information about LogLens' function and use cases, for more detailed installation information, please navigate to our [install guide](docs/INSTALL.md).
 
-## Quick Start Guide
-These steps will get LogLens running on the sample file provided. For more detailed setup information, please navigate to the [install guide](docs/INSTALL.md).
-1. On the repository GitHub page, select **Code** and **Download ZIP**. Extract the ZIP file and note the location of the folder.
-2. Open your device's terminal and navigate to the folder you have extracted:
+**Quick Start Guide**:
+1. Navigate to the root directory of LogLens
 ```bash
-cd path/to/folder
+cd root/directory/location
 ```
 3. Run LogLens on the sample file:
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
 ```
-4. Check your result, the program should output the following:
+3. Check your result, the program should output the following:
 ```bash
 Records matching ERROR: 2
 ```
 
 
-## Using the program
+
 
 Run the following command after you have found the correct folder:
 
