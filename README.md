@@ -31,6 +31,7 @@ Download the ZIP file from the code tab of this repository and extract it. Note 
 cd root/directory/location
 ```
 Replace the text after "cd" with the location of your LogLens folder.
+
 2. Run LogLens on the sample file:
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
