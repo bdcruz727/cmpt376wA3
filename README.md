@@ -15,13 +15,28 @@ LogLens does not:
 
 ## System Requirements
 
- Python 3.10 or newer is required. To check if Python is installed or which version you have installed, type `python --version` in your terminal.
->[!NOTE] on some devices, `python` may be replaced by `py` or `python3`. For all examples, `python` will be used, but check which is compatible with your device.
+Python 3.10 or newer is required. To check if Python is installed or which version you have installed, type `python --version` in your terminal.
+
+>[!NOTE]
+>On some devices, `python` may be replaced by `py` or `python3`. For all examples in this document, `python` will be used, however please check which is compatible with your device.
 
 
-## Quick Start
+## Quick Start Guide
+These steps will get LogLens running on the sample file provided. For more detailed setup information, please navigate to the [install guide](docs/INSTALL.md).
+1. On the repository GitHub page, select **Code** and **Download ZIP**. Extract the ZIP file and note the location of the folder.
+2. Open your device's terminal and navigate to the folder you have extracted:
+```bash
+cd path/to/folder
+```
+3. Run LogLens on the sample file:
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
+4. Check your result, the program should output the following:
+```bash
+Records matching ERROR: 2
+```
 
-First, get the project files from GitHub. Then install the program using `pip install log-lens` and run it by typing `loglens`. If you can't make it work, see docs/INSTALL.md. You probably won't need those instructions.
 
 ## Using the program
 
