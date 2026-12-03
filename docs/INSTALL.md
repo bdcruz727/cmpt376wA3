@@ -71,7 +71,7 @@ Run the following command:
 python loglens.py --file data/sample_logs.csv
 ```
 
-You should see:
+Expected output::
 ```text
 Records matching ALL: 6
 ```
@@ -82,7 +82,7 @@ LogLens also accepts certain options. `--level` filters records by log level (e.
 python loglens.py --file data/sample_logs.csv --level ERROR
 ```
 
-You should see:
+Expected output::
 
 ```text
 Records matching ERROR: 2
@@ -91,20 +91,6 @@ Records matching ERROR: 2
 For all valid command-line options, see the [README](../README.md).
 
 If you see something different than expected, see [Troubleshooting](#troubleshooting).
-
-## Running Your Files
-As mentioned before, your log files must be **CSV** files with column headers `timestamp`, `level`, and `message`.
-
-Running LogLens on your files will take the form:
-```bash
-python loglens.py --file <path>
-```
-where `<path>` is the filepath of your log file **relative** to the repository root. Please note that the `--file` argument is mandatory.
-
-**Example:** To run LogLens on a log file named `mylog.csv` located inside the repository's `data` folder:
-```bash
-python loglens.py --file data/mylog.csv
-```
 
 ## Troubleshooting
 
