@@ -23,11 +23,14 @@ Python 3.10 or newer is required. To check if Python is installed or which versi
 ## Using LogLens
 This document provides information about how to use LogLens, required file formats and different filter options. For more detailed installation information, please navigate to our [install guide](docs/INSTALL.md).
 
+Download the ZIP file from the code tab of this repository and extract it. Note the location of the extracted folder.
+
 ### Quick Start Guide:
 1. Navigate to the root directory of LogLens
 ```bash
 cd root/directory/location
 ```
+Replace the text after "cd" with the location of your LogLens folder.
 2. Run LogLens on the sample file:
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
@@ -59,7 +62,7 @@ LogLens only reads your file. It does not modify, repair, or analyze it, and it 
 
 ## Input format
 
-Your CSV must have a header row with these exact column names: `timestamp`, `level`, and `message`. The `level` values must be `INFO`, `WARN`, or `ERROR`. See the [example](data/sample_logs.csv) for a working example.
+Your CSV must have a header row with these exact column names: `timestamp`, `level`, and `message`. The `level` values must be `INFO`, `WARN`, or `ERROR`. See the [data/sample_logs.csv](data/sample_logs.csv) for a working example.
 
 ## Getting help
 
