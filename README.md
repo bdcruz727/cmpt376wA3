@@ -1,6 +1,6 @@
 # LogLens
 
-LogLens is a locally run command-line script that counts the number of records in a CSV log file. It is designed to be used by computing students and interns with an understanding of CSV log files as well as using the terminal.
+LogLens is a locally run **command-line script** that counts the number of records in a **CSV log file**. It is designed to be used by computing students and interns with an understanding of CSV log files as well as using the terminal.
 
 ## Contents
 
@@ -28,8 +28,13 @@ Python 3.10 or newer is required. To check if Python is installed or which versi
 >[!NOTE]
 >On some devices, `python` may be replaced by `py` or `python3`. For all examples in this document, `python` will be used, however please check which is compatible with your device.
 
+## Input File format
+LogLens **ONLY** works with **CSV** files.
+
+Your CSV must have a header row with these exact column names: `timestamp`, `level`, and `message`. The `level` values must be `INFO`, `WARN`, or `ERROR`. See the [data/sample_logs.csv](data/sample_logs.csv) for a working example.
+
 ## Using LogLens
-This document provides information about how to use LogLens, required file formats and different filter options. For more detailed installation information, please navigate to our [install guide](docs/INSTALL.md).
+This document provides information about how to use LogLens, required file formats and different filter options. For more detailed installation and troubleshooting information, please navigate to our [install guide](docs/INSTALL.md).
 
 Download the ZIP file from the code tab of this repository and extract it. Note the location of the extracted folder.
 
@@ -72,10 +77,6 @@ Records matching ALL: 6
 To list the options, run `python loglens.py --help`.
 
 LogLens only reads your file. It does not modify, repair, or analyze it, and it does not send your data anywhere.
-
-## Input format
-
-Your CSV must have a header row with these exact column names: `timestamp`, `level`, and `message`. The `level` values must be `INFO`, `WARN`, or `ERROR`. See the [data/sample_logs.csv](data/sample_logs.csv) for a working example.
 
 ## Getting help
 
