@@ -11,7 +11,6 @@ To learn about LogLens features, capabilities, and command-line options, please 
 * [Obtaining the Files](#obtaining-the-files)
 * [Before You Run](#before-you-run)
 * [Testing Your Setup](#testing-your-setup)
-* [Running Your Files](#running-your-files)
 * [Troubleshooting](#troubleshooting)
 
 ## Prerequisites
